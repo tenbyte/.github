@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="animated-slot-counter.svg?v=966868f9547a" alt="Commit Counter" height="90" />
+<img src="animated-slot-counter.svg?v=6875580a6a0c" alt="Commit Counter" height="90" />
 
 <br/>
 <br/>
